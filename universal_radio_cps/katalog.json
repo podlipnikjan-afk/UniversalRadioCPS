@@ -1,0 +1,710 @@
+{
+  "ime": "Universal Radio CPS – skladišče",
+  "posodobljeno": "2026-12-01 17:33",
+  "postavke": [
+    {
+      "id": "opengd77-cps",
+      "naslov": "OpenGD77 CPS – namestitev (E2026.05.26.01)",
+      "vrsta": "program",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "E2026.05.26.01",
+      "datoteka": "OpenGD77/OpenGD77CPSInstaller_E2026.05.26.01.exe",
+      "velikost": 9374229,
+      "sha256": "74b5d81e1076d3213ce3ecc57b112601a9502b33ae43ec1b6543447887a3ca18",
+      "vir": "https://www.opengd77.com/downloads/PC_CPS/Latest/OpenGD77CPSInstaller_E2026.05.26.01.exe",
+      "namesti": "exe"
+    },
+    {
+      "id": "dm1701-cps-1.05",
+      "naslov": "Baofeng DM-1701 – uradni program (CPS) 1.05",
+      "vrsta": "program",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "1.05",
+      "datoteka": "Baofeng/DM-1701/Baofeng_DM-1701_CPS_1.05.zip",
+      "velikost": 5341813,
+      "sha256": "c315d94a0c0daf37d7986be68c36975d305d9034936d271ed5d6de21c313ce10",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-1701_CPS_1.05.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm32uv-cps-1.60",
+      "naslov": "Baofeng DM-32UV – uradni program (CPS) 1.60",
+      "vrsta": "program",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "1.60",
+      "datoteka": "Baofeng/DM-32UV/BAOFENG_DM-32UV_CPS_v1.60_20260608.zip",
+      "velikost": 11648018,
+      "sha256": "8541dc78b2fb5b4a09de9954519b0c8a96baa3ca5717bd4caf04893e095ef895",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_DM-32UV_CPS_v1.60_20260608.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm32uv-cps-1.45",
+      "naslov": "Baofeng DM-32UV – uradni program (CPS) 1.45",
+      "vrsta": "program",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "1.45",
+      "datoteka": "Baofeng/DM-32UV/Baofeng_DM-32UV_CPS_v1.45.zip",
+      "velikost": 4365417,
+      "sha256": "8c52bcb107db680439e646d6f593f465cc983d1ce0a112c1c7c534524251e6f9",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-32UV_CPS_v1.45.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm32uv-fw-1.01.048",
+      "naslov": "Baofeng DM-32UV – firmware 1.01.048",
+      "vrsta": "firmware",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "1.01.048",
+      "datoteka": "Baofeng/DM-32UV/Baofeng_DM-32UV_Firmware_v1.01.048.zip",
+      "velikost": 659586,
+      "sha256": "79ee0f41de20231300d6cad1e3d063148cc03c8e3c6d40924fc7198601c6336d",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-32UV_Firmware_v1.01.048.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm32uv-fw-navodila",
+      "naslov": "Baofeng DM-32UV – navodila za firmware (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/DM-32UV/Baofeng_DM-32UV_Firmware_Update_Guide.pdf",
+      "velikost": 221472,
+      "sha256": "04f7eda430a4351f457499fa511b2e24c3c0027a297e2fa6cb774c1609fc5cfc",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-32UV_Firmware_Update_Guide.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "dm32uv-slika",
+      "naslov": "Baofeng DM-32UV – orodje za sliko ob vklopu",
+      "vrsta": "orodje",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/DM-32UV/Baofeng_DM-32UV_Picture_Tool.zip",
+      "velikost": 7206505,
+      "sha256": "a91aa6c31377b7b3ac4d6748a7095950efbfffa49e4dbfbcfc450a7631215b78",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-32UV_Picture_Tool.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm32uv-prirocnik",
+      "naslov": "Baofeng DM-32UV – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "dm32uv"
+      ],
+      "verzija": "2025-02-10",
+      "datoteka": "Baofeng/DM-32UV/Baofeng_DM-32UV_User_Manual_20250210.pdf",
+      "velikost": 4725476,
+      "sha256": "092d6f1ff23794bb89da4157267e4ac3fe9d595e625938e8121d8da3a01624b3",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_DM-32UV_User_Manual_20250210.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv5-serija-cps",
+      "naslov": "Baofeng UV-5R / UV-5RA / UV-5RE / GT-3 – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv5r",
+        "uv82",
+        "uv82hp"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-5R/Baofeng_UV-5_Series_UV-5R_UV-5RA_UV-5RE_UV-5R_GT-3Series_GT-3_GT-3TP_Programming_Software_update.rar",
+      "velikost": 2604693,
+      "sha256": "142ada9f496081cf5c0cd766ebb27a254a31fa16126b069cc24408b9e3fccc1b",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5_Series_UV-5R_UV-5RA_UV-5RE_UV-5R_GT-3Series_GT-3_GT-3TP_Programming_Software_update.rar",
+      "namesti": "odpri"
+    },
+    {
+      "id": "bf888s-cps",
+      "naslov": "Baofeng BF-888S – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "bf888"
+      ],
+      "verzija": "2024-03-01",
+      "datoteka": "Baofeng/BF-888/Baofeng_BF-888S_CPS_NEW_20240301.zip",
+      "velikost": 1779364,
+      "sha256": "ca5f375f2e8fae1ef74eff2363becebb53bb396f831ad2051aa86c67a4866f4c",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_BF-888S_CPS_NEW_20240301.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv5rm-cps",
+      "naslov": "Baofeng UV-5RM – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "5rm"
+      ],
+      "verzija": "2023-11-24",
+      "datoteka": "Baofeng/UV-5RM/Baofeng_UV-5RM_CPS_20231124.zip",
+      "velikost": 1763209,
+      "sha256": "a358ba9a209a5c1c8ba54698abc1176e0f22aeaa82d4bfe52254714c1e4ebc62",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5RM_CPS_20231124.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv5rm-plus-cps",
+      "naslov": "Baofeng UV-5RM Plus – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "5rm"
+      ],
+      "verzija": "2024-03-27",
+      "datoteka": "Baofeng/UV-5RM/BAOFENG_UV-5RM_Plus_CPS_20240327.zip",
+      "velikost": 1763325,
+      "sha256": "63fcd01605238017040647c4fe3a8d2cccf544d76440027511c1953255d2b13f",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_UV-5RM_Plus_CPS_20240327.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv5rm-plus-gps-cps",
+      "naslov": "Baofeng UV-5RM Plus GPS – uradni program 1.17",
+      "vrsta": "program",
+      "postaje": [
+        "5rm"
+      ],
+      "verzija": "1.17",
+      "datoteka": "Baofeng/UV-5RM/Baofeng_UV-5RM_Plus_GPS_CPS_V1.17.zip",
+      "velikost": 2869896,
+      "sha256": "12dbcbce64381d03e1922e481ddc7455da04755244efa5090bcdd372528318cb",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5RM_Plus_GPS_CPS_V1.17.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv5rx-cps",
+      "naslov": "Baofeng UV-5RX (5RX) – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "5rx"
+      ],
+      "verzija": "2023-11-24",
+      "datoteka": "Baofeng/5RX/Baofeng_UV-5RX_CPS_20231124.zip",
+      "velikost": 2054053,
+      "sha256": "4848128a68dcb0d2ddfa54c65ad43591718d8e9e3b62112691ff6cd60926590a",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5RX_CPS_20231124.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv9r-cps",
+      "naslov": "Baofeng UV-9R – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv9r"
+      ],
+      "verzija": "2023-10-19",
+      "datoteka": "Baofeng/UV-9R/BAOFENG_UV-9R_CPS_20231019.zip",
+      "velikost": 2611077,
+      "sha256": "9d0786e094c2e028febfb49ce19c8b7a1b0530657cb26298f36f0b5fd3587610",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_UV-9R_CPS_20231019.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv17r-cps",
+      "naslov": "Baofeng UV-17R – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv17",
+        "uv17rplus",
+        "uv17pro"
+      ],
+      "verzija": "2023-08-01",
+      "datoteka": "Baofeng/UV-17/BAOFENG_UV-17R_CPS_20230801.zip",
+      "velikost": 1763725,
+      "sha256": "fa3d41f871480ff104908721d4fb17e884dc4b713160a255cb3ddc6536ee78b0",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_UV-17R_CPS_20230801.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv21r-cps",
+      "naslov": "Baofeng UV-21R – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv21prov2",
+        "uv21progps"
+      ],
+      "verzija": "2024-09-02",
+      "datoteka": "Baofeng/UV-21/BAOFENG_UV-21R_CPS_20240902.zip",
+      "velikost": 1763725,
+      "sha256": "fa3d41f871480ff104908721d4fb17e884dc4b713160a255cb3ddc6536ee78b0",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_UV-21R_CPS_20240902.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv21l-cps",
+      "naslov": "Baofeng UV-21L – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv21prov2"
+      ],
+      "verzija": "2023-11-30",
+      "datoteka": "Baofeng/UV-21/Baofeng_UV-21L_CPS_20231130.zip",
+      "velikost": 1762721,
+      "sha256": "87edbabe81aeb05efe7230be77ec422ec028a50140cb66a3ba992db6bc537c6e",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-21L_CPS_20231130.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv25-cps",
+      "naslov": "Baofeng UV-25 – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv25"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-25/Baofeng_UV-25_CPS.zip",
+      "velikost": 1763287,
+      "sha256": "d9e440a0f7aa74fdec9581979ae6fa5611b32a8e3fa30356ed7e7a4fb98c5f1b",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-25_CPS.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv25plus-fw",
+      "naslov": "Baofeng UV-25 Plus – posodobitev firmwara (navodila)",
+      "vrsta": "firmware",
+      "postaje": [
+        "uv25"
+      ],
+      "verzija": "2025-05-26",
+      "datoteka": "Baofeng/UV-25/Baofeng_UV-25_Plus_Firware_Update_Guide_20250526.zip",
+      "velikost": 310988,
+      "sha256": "60f25178ad65fb91ec381f841c02b3a2fc0fc5f8861412fef2788b0dc4305179",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-25_Plus_Firware_Update_Guide_20250526.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv28plus-cps",
+      "naslov": "Baofeng UV-28 Plus – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "uv28"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-28/Baofeng_UV-28_Plus_CPS.zip",
+      "velikost": 1756209,
+      "sha256": "7ad251426cc616aa9c177e8ab3505a94f41e1e2dd025ecd0629b2d8037cd2b75",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-28_Plus_CPS.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv32-cps",
+      "naslov": "Baofeng UV-32 – uradni program 1.4.7",
+      "vrsta": "program",
+      "postaje": [
+        "uv32"
+      ],
+      "verzija": "1.4.7",
+      "datoteka": "Baofeng/UV-32/Baofeng_UV-32_CPS_v1.4.7.zip",
+      "velikost": 1755667,
+      "sha256": "d2635bde922a66a182efd00a9c6aae9e79c057648429d3f937fc28051f73fbb2",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-32_CPS_v1.4.7.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "k5plus-cps",
+      "naslov": "Baofeng K5 Plus – uradni program",
+      "vrsta": "program",
+      "postaje": [
+        "k5plus"
+      ],
+      "verzija": "2024-09-02",
+      "datoteka": "Baofeng/K5-Plus/BAOFENG_K5_Plus_CPS_20240902.zip",
+      "velikost": 1763325,
+      "sha256": "63fcd01605238017040647c4fe3a8d2cccf544d76440027511c1953255d2b13f",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_K5_Plus_CPS_20240902.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "k6-cps",
+      "naslov": "Baofeng K6 – uradni program 1.1.2",
+      "vrsta": "program",
+      "postaje": [
+        "k6"
+      ],
+      "verzija": "1.1.2",
+      "datoteka": "Baofeng/K6/BAOFENG_K6_CPS_1.1.2_20240913.zip",
+      "velikost": 2641433,
+      "sha256": "3f9c52ece3a8b6726fba4135b5a0f458b5d81f47d2e83af75045e82d8931b917",
+      "vir": "https://baofeng.s3.amazonaws.com/BAOFENG_K6_CPS_1.1.2_20240913.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "kabel-gonilnik",
+      "naslov": "Baofeng – gonilnik za programirni kabel (navodila)",
+      "vrsta": "gonilnik",
+      "postaje": [],
+      "verzija": "",
+      "datoteka": "Gonilniki/Installation Guideline of Baofeng Programming Cable Driver.zip",
+      "velikost": 286012,
+      "sha256": "ee82217be7ab6740554836223644110f21e65191d5bdef23173788c8c8f56a24",
+      "vir": "https://baofeng.s3.amazonaws.com/Installation%20Guideline%20of%20Baofeng%20Programming%20Cable%20Driver.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv5r-prirocnik",
+      "naslov": "Baofeng UV-5R – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv5r"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-5R/Baofeng_UV-5R_UV-5R-Plus_GT-3_Users_Manual.pdf",
+      "velikost": 3398881,
+      "sha256": "a9ede1ccf1df1a3a6207b98946ad75bcd2d3b0595aaba3b4dd0bb6c4847bd1f0",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5R_UV-5R-Plus_GT-3_Users_Manual.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv82-prirocnik",
+      "naslov": "Baofeng UV-82 – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv82",
+        "uv82hp"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-82/UV82L_Manual.pdf",
+      "velikost": 6930995,
+      "sha256": "a417eea212390ca9eebec4774af800967ea39c529ede5a0b77ba2527ec053f1c",
+      "vir": "http://s3.image.ro.s3.amazonaws.com/download/UV82L_Manual.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "bf888-prirocnik",
+      "naslov": "Baofeng BF-888S – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "bf888"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/BF-888/BaoFeng-BF888s-Manual.pdf",
+      "velikost": 51683,
+      "sha256": "5be1f4e1bc7370055aed59976e6b5a658efb9296c826343081b645b9c958ebf7",
+      "vir": "http://s3.image.ro.s3.amazonaws.com/download/BaoFeng-BF888s-Manual.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv21r-prirocnik",
+      "naslov": "Baofeng UV-21R – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv21prov2"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-21/Baofeng_UV-21R_User_Manual_EN_20240902.pdf",
+      "velikost": 4553471,
+      "sha256": "f04a89b4ce4f9f7c1548872fea8c85d6e92279247dddfc92dbca603f365e1bf9",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-21R_User_Manual_EN_20240902.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv28plus-prirocnik",
+      "naslov": "Baofeng UV-28 Plus – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv28"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-28/Baofeng_UV-28_Plus_User_Manual.pdf",
+      "velikost": 2511738,
+      "sha256": "23682eec5b0ca32a91d7465f0e7d94dcc64e49fdff0d8e53cd1a9f6e9dc827b0",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-28_Plus_User_Manual.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv32-prirocnik",
+      "naslov": "Baofeng UV-32 – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv32"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-32/Baofeng_UV-32_User_Manual.pdf",
+      "velikost": 12162303,
+      "sha256": "cdf7936288d4182500b4c79eee1288338bde91c1cb6b9e8352d4b5d2e54ed627",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-32_User_Manual.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "k6-prirocnik",
+      "naslov": "Baofeng K6 – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "k6"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/K6/Baofeng_K6_User_Manual_2024-08-02.pdf",
+      "velikost": 2294465,
+      "sha256": "22d8ee6902bcd02b75b566207e2b96dc91974a2cf5d7b3059cd7a21990613af0",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_K6_User_Manual_2024-08-02.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv25-prirocnik",
+      "naslov": "Baofeng UV-25 Plus – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "uv25"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-25/Baofeng_UV-25_PLUS_User_Manual_EN_20250227.pdf",
+      "velikost": 3841801,
+      "sha256": "c57aa41d7efd32651c1e880bc4cf0bcbb1eea5f83541d84f12580b5eb624a2de",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-25_PLUS_User_Manual_EN_20250227.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "uv5rm-prirocnik",
+      "naslov": "Baofeng UV-5RM Plus / K5 Plus – priročnik (PDF)",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "5rm",
+        "k5plus"
+      ],
+      "verzija": "",
+      "datoteka": "Baofeng/UV-5RM/Baofeng_UV-5RM_PLUS_K5PLUS_User_Manual_20250427.pdf",
+      "velikost": 1876542,
+      "sha256": "59f1dd1dbf757756717a933f3ce0a86c79a74fc2a8221b11cc33ff4239225387",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-5RM_PLUS_K5PLUS_User_Manual_20250427.pdf",
+      "namesti": "odpri"
+    },
+    {
+      "id": "opengd77-cps-20260323",
+      "naslov": "OpenGD77 CPS – namestitev (E2026.03.23.01)",
+      "vrsta": "program",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "E2026.03.23.01",
+      "datoteka": "OpenGD77/OpenGD77CPSInstaller_E2026.03.23.01.exe",
+      "velikost": 9372961,
+      "sha256": "d3d680a9ada4132ae087efd34a8d0cac912738f5e05b1d688d82029856eca066",
+      "vir": "https://opengd77.eu/index.php?dir=OpenGD77-Installer/&file=OpenGD77CPSInstaller_E2026.03.23.01.exe&download=1",
+      "namesti": "exe"
+    },
+    {
+      "id": "opendm1701-fw",
+      "naslov": "OpenGD77 firmware za DM-1701 (R20260504)",
+      "vrsta": "firmware",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "R20260504",
+      "datoteka": "OpenGD77/OpenDM1701.zip",
+      "velikost": 249271,
+      "sha256": "e853e12f52e9b3e5eb801efb42db5d317645183cd7f8555022ae5ba1d4f7357a",
+      "vir": "https://opengd77.eu/MDUV380_DM1701_RT3S_RT84/R20260504/OpenDM1701.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "opendm1701-changelog",
+      "naslov": "OpenGD77 DM-1701 – seznam sprememb",
+      "vrsta": "prirocnik",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "R20260504",
+      "datoteka": "OpenGD77/changelog.txt",
+      "velikost": 760,
+      "sha256": "53eaf6bf89d9e8558ddf9dd980a35404bbbc1555e6fb69cebbb86656f6d762aa",
+      "vir": "https://opengd77.eu/MDUV380_DM1701_RT3S_RT84/R20260504/changelog.txt",
+      "namesti": "odpri"
+    },
+    {
+      "id": "md9600-donor",
+      "naslov": "TYT MD-9600 – originalni firmware (»donor« za OpenGD77)",
+      "vrsta": "firmware",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "2021-05-25",
+      "datoteka": "OpenGD77/210525 MD-9600 V4 firmware for PLL2571.zip",
+      "velikost": 7096817,
+      "sha256": "ede4bbb662cc14fe28224b73279f6e57366a800f8a5bda9c38eb29d13457b468",
+      "vir": "https://opengd77.eu/MD9600_RT90/210525%20MD-9600%20V4%20firmware%20for%20PLL2571.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dfuse-gonilniki",
+      "naslov": "STM DfuSe 3.0.6 – gonilniki za DM-1701",
+      "vrsta": "gonilnik",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "3.0.6",
+      "datoteka": "Gonilniki/Dfuse_3.0.6_drivers.zip",
+      "velikost": 3148649,
+      "sha256": "ca17c9561a0189a1250e387bbbacfa8e0079f3dc973ed1075e91700dadcfc393",
+      "vir": "https://opengd77.eu/OpenGD77-Installer/Dfuse_3.0.6_drivers.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "wdi-simple-opengd77",
+      "naslov": "WinUSB za DM-1701 in Abbree 880",
+      "vrsta": "gonilnik",
+      "postaje": [
+        "dm1701",
+        "abbree880"
+      ],
+      "verzija": "E2026.05.26.01",
+      "datoteka": "Gonilniki/wdi-simple/wdi-simple.exe",
+      "velikost": 6404608,
+      "sha256": "2baf73145c8800a3a60a3dd50ac589337f18ac7c31fdc8c70d525ca0ff41ce81"
+    },
+    {
+      "id": "com-gonilniki",
+      "naslov": "OpenGD77 – gonilniki za serijska vrata",
+      "vrsta": "gonilnik",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "",
+      "datoteka": "Gonilniki/com_driver_files.zip",
+      "velikost": 11171003,
+      "sha256": "7df7f83650f7707cf89e64455412b3abde504abb781cea115bf843dc534b466b",
+      "vir": "https://opengd77.eu/OpenGD77-Installer/com_driver_files.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "zadig",
+      "naslov": "Zadig 2.9 – gonilnik WinUSB (za grid.radio)",
+      "vrsta": "orodje",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "2.9",
+      "datoteka": "Gonilniki/zadig-2.9.exe",
+      "velikost": 5334088,
+      "sha256": "4ecaa95df3da3621486a043aef8b3050b8bafe7c901402871e816229ef82039b",
+      "vir": "https://github.com/pbatard/libwdi/releases/download/v1.5.1/zadig-2.9.exe",
+      "namesti": "exe"
+    },
+    {
+      "id": "d878uvplus-cps-3.06",
+      "naslov": "Anytone AT-D878UV Plus – program in firmware 3.06",
+      "vrsta": "program",
+      "postaje": [
+        "d878uvii"
+      ],
+      "verzija": "3.06",
+      "datoteka": "Anytone/Anytone_D878UV_PLUS_V3.06_250123.zip",
+      "velikost": 20366739,
+      "sha256": "80541301cd8857f3df47a8d904ab3f1958f8c2b010362e3e6f92038eba8d7e61",
+      "vir": "https://img001.video2b.com/1519/file_01737624590046.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "d168uv-cps-1.05",
+      "naslov": "Anytone AT-D168UV – program in firmware 1.05",
+      "vrsta": "program",
+      "postaje": [
+        "d168uv"
+      ],
+      "verzija": "1.05",
+      "datoteka": "Anytone/Anytone_D168UV_V1.05_250123.zip",
+      "velikost": 23367698,
+      "sha256": "cb632622e0957efcdfc7fa431009e5d9900a5959b3d5109d195705a68c67350a",
+      "vir": "https://img001.video2b.com/1519/file_01737624679895.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "uvk5-egzumer-0.22",
+      "naslov": "Quansheng UV-K5 – firmware egzumer 0.22",
+      "vrsta": "firmware",
+      "postaje": [
+        "uvk5"
+      ],
+      "verzija": "0.22",
+      "datoteka": "Quansheng/egzumer_v0.22.packed.bin",
+      "velikost": 60346,
+      "sha256": "2db790c8ed25a427ccef908f087808aaf917781da8b19cd73633a45aeba89125",
+      "vir": "https://github.com/egzumer/uv-k5-firmware-custom/releases/download/v0.22/egzumer_v0.22.packed.bin",
+      "namesti": "odpri"
+    },
+    {
+      "id": "d168uv-fw-1.07",
+      "naslov": "AnyTone AT-D168UV – tovarniški firmware 1.07",
+      "vrsta": "firmware",
+      "postaje": [
+        "d168uv"
+      ],
+      "verzija": "1.07",
+      "datoteka": "Anytone/D168UV-V1.07.zip",
+      "velikost": 23409636,
+      "sha256": "bd6fab019a76198cb0561f132517b2ad1777c6a8204c436be26b8a183265e448",
+      "vir": "https://anytoneusa.com/Files/D168UV%20V1.07%20official%20release%20250614.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "d878uvii-fw-3.08n",
+      "naslov": "AnyTone AT-D878UVII Plus – tovarniški firmware 3.08N (arhiv)",
+      "vrsta": "firmware",
+      "postaje": [
+        "d878uvii"
+      ],
+      "verzija": "3.08N",
+      "datoteka": "Anytone/D878UVII-Plus-V3.08N.zip",
+      "velikost": 26373014,
+      "sha256": "b7c287ec3f087791e033d4c7086ee876da9bc7e07664e2b7e9d27cb4c396e413",
+      "vir": "https://anytoneusa.com/Files/D878UVII%20PLUS%20V3.08N%20official%20release%20250614.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "d878uvii-fw-4.00",
+      "naslov": "AnyTone AT-D878UVII Plus – tovarniški firmware 4.00",
+      "vrsta": "firmware",
+      "postaje": [
+        "d878uvii"
+      ],
+      "verzija": "4.00",
+      "datoteka": "Anytone/D878UVII-Plus-V4.00.zip",
+      "velikost": 27573577,
+      "sha256": "5ba14d88cebef105365e8977529a5817d1d163a9e9eccc5156ccd9575be500e6",
+      "vir": "https://support.bridgecomsystems.com/hubfs/Tech%20%28AnyTone%29/AT-D878UVII/D878UVII%20PLUS%20V4.00%20official%20release%20250815.zip?hsLang=en",
+      "namesti": "zip"
+    },
+    {
+      "id": "uv25plus-fw-0.23",
+      "naslov": "Baofeng UV-25 Plus – proizvajalčev paket firmwara 0.23",
+      "vrsta": "firmware",
+      "postaje": [
+        "uv25plus"
+      ],
+      "verzija": "0.23",
+      "datoteka": "Baofeng/UV-25-Plus/UV-25-Plus-firmware-20250526.zip",
+      "velikost": 310988,
+      "sha256": "60f25178ad65fb91ec381f841c02b3a2fc0fc5f8861412fef2788b0dc4305179",
+      "vir": "https://baofeng.s3.amazonaws.com/Baofeng_UV-25_Plus_Firware_Update_Guide_20250526.zip",
+      "namesti": "zip"
+    },
+    {
+      "id": "dm1701-radioddity-fw-02.03",
+      "naslov": "Baofeng DM-1701 – tovarniški firmware V02.03 (izdaja Radioddity)",
+      "vrsta": "firmware",
+      "postaje": [
+        "dm1701"
+      ],
+      "verzija": "02.03",
+      "datoteka": "Baofeng/DM-1701/DM-1701-V02.03.zip",
+      "velikost": 11934851,
+      "sha256": "182c13f98e03640fc6894918680c522392c7448d3832673b3488b42274d9128a",
+      "vir": "https://dm-1701.s3.amazonaws.com/DM-1701%20CPS%201.05%20__%20FW%20V02.03.zip",
+      "namesti": "zip"
+    }
+  ]
+}

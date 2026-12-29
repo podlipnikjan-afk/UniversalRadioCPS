@@ -1,0 +1,7 @@
+pyserial
+pyusb
+Pillow
+sv-ttk
+ruamel.yaml
+pytest
+# CHIRP: install separately from the upstream project (see README).
