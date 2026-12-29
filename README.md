@@ -44,3 +44,7 @@ Configuration and backups default to local user directories. A custom library or
 ## Third-party software
 
 See [third-party notices](THIRD_PARTY_NOTICES.md). Use only compatible firmware and follow all applicable radio regulations.
+
+## License
+
+The project source is licensed under the GNU General Public License, version 3 (GPL-3.0-only). See [LICENSE](LICENSE). Third-party software and materials retain their respective licenses.
